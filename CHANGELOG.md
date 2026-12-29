@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0-alpha.3 (2026-12-29)
+
+- Rewrote `@engine/*` imports to `@askkim/offline-pwa-engine/engine/*` and shared host imports to `@askkim/pedigree-host/*` (0 file(s) updated).
+- Synced README version and remaining host-dependency list with `PLUGIN_MANIFEST`.
+
 ## 0.1.0-alpha.2 (2026-12-29)
 
 - Added `@askkim/pedigree-host` peer dependency for the 9 shared host contracts.

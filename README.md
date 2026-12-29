@@ -2,7 +2,7 @@
 
 Route-less FFA youth project record book plugin contract and helpers for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.3` (Alpha V1)
 - **Module ID:** `youth-ffa-books`
 - **Kind:** `panel`
 - **Default status:** `hidden`
@@ -22,9 +22,7 @@ Extracted verbatim under `src/plugin/` (0 file(s)). The compiled package entrypo
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
-These imports are resolved by the host app (`AskKim/A3-5` / `AskKim/Pedigree`) during app bundling:
-
-- `@domain/models`
+- *(none — all shared contracts resolved via `@askkim/pedigree-host` and `@askkim/offline-pwa-engine`)*
 
 ## Workflows
 

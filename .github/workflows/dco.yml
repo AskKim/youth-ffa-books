@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: 2024-2026 AskKim
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# PART 1 — FOR HUMANS: Checks pull request commits carry a Signed-off-by line (DCO).
+# PART 2 — FOR AI / DEVELOPERS: Thin caller over AskKim/offline-pwa-engine reusable-dco.
+
+name: DCO
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  dco:
+    uses: AskKim/offline-pwa-engine/.github/workflows/reusable-dco.yml@main

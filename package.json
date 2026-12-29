@@ -1,0 +1,61 @@
+{
+  "name": "@askkim/youth-ffa-books",
+  "version": "0.1.0-alpha.1",
+  "private": false,
+  "description": "Route-less FFA youth project record book plugin contract and helpers for The Free Pedigree Project.",
+  "license": "AGPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AskKim/youth-ffa-books.git"
+  },
+  "homepage": "https://github.com/AskKim/youth-ffa-books#readme",
+  "bugs": {
+    "url": "https://github.com/AskKim/youth-ffa-books/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./manifest": {
+      "types": "./dist/pluginManifest.d.ts",
+      "import": "./dist/pluginManifest.js"
+    },
+    "./source/*": "./src/plugin/*"
+  },
+  "files": [
+    "dist",
+    "src",
+    "!src/**/__tests__",
+    "!src/**/*.test.ts",
+    "!src/**/*.test.tsx",
+    "LICENSE",
+    "LICENSE-APACHE",
+    "NOTICE",
+    "DCO",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "lucide-react": ">=0.400.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.build.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "node --test test/manifest.test.mjs",
+    "pack:check": "npm pack --dry-run",
+    "verify": "npm run typecheck && npm run build && npm run test && npm run pack:check"
+  }
+}

@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2024-2026 AskKim
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# PART 1 — FOR HUMANS: Verifies LICENSE, LICENSE-APACHE, and NOTICE match the project's dual license.
+# PART 2 — FOR AI / DEVELOPERS: Thin caller over AskKim/offline-pwa-engine reusable-license-check.
+
+name: License Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  license:
+    uses: AskKim/offline-pwa-engine/.github/workflows/reusable-license-check.yml@main
+    with:
+      license-id: "AGPL-3.0"
+      dual-licence: true
+      check-headers: false
+      source-dirs: "src"

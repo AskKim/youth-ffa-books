@@ -1,6 +1,6 @@
 {
   "name": "@askkim/youth-ffa-books",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "Route-less FFA youth project record book plugin contract and helpers for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -46,7 +46,8 @@
   "peerDependencies": {
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0",
-    "lucide-react": ">=0.400.0"
+    "lucide-react": ">=0.400.0",
+    "@askkim/pedigree-host": ">=0.1.0-alpha.1"
   },
   "devDependencies": {
     "typescript": "^5.8.3"
